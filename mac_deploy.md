@@ -3,7 +3,7 @@ mac 上除了安装、配置mongodb数据库不同外， 其他步骤与window�
 
 * 确保系统已安装 git 以及 node 环境;(mac 安装git node直接百度 mac git/ mac node即可, 没什么难度)
 
-* mac终端进入某一目录（建议进入工作目录，例如：Users/userName/mygit）:
+* mac终端进入某一目录（建议进入工作目录，例如：Users/userName/mygit）后运行以下指令:
 ```Bash
 git clone https://github.com/wteam-xq/tkd_server 
 ```
