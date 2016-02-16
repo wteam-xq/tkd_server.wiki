@@ -34,11 +34,9 @@ git clone https://github.com/wteam-xq/tkd_server
 	* 执行命令：./mongod --dbpath /User/yourName/.../mongodb/data/db
 	* (本人执行的命令： ./mongod --dbpath ../data/db)
 	* //切记是 ./mongod ，网上有的说是mongod 但是我试过是错误的
+ * 看到`waiting for connections on port 27017`，表示启动mongoDB server成功，启动后注意不要关闭终端
  
-* 第六步：启动mongod
-	* 终端进入上述"mongodb/bin"目录，使用命令“./mongod”启动mongoDB server，启动后注意不要关闭终端
- 
-* 第七步：启动mongo
+* 第六步：启动mongo
 	* 另外打开一个终端窗口【快捷键 command+T 】，
 	* 同样为了方便起见，终端再次进入"mongodb/bin"目录，运行命令"./mongo"
 	* 这时可以看到mongoDB的控制台在终端上出现了，这时就可以使用任意mongoDB的命令操作mongoDB数据了，就和使用mysql命令行操作mysql一样；
